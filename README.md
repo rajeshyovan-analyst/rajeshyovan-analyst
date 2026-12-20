@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**rajeshyovan-analyst/rajeshyovan-analyst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Rajesh Yovan 👋
 
-Here are some ideas to get you started:
+### Aspiring Data Analyst | Business Analytics | BI Reporting
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am an aspiring Data Analyst with a background in Accounting & Finance and currently pursuing an MBA in Business Data Analytics.
+
+I enjoy working with data, identifying trends, building dashboards and transforming raw information into meaningful business insights.
+
+## 🎓 Education
+- B.Com – Accounting & Finance
+- IIT Madras – Programming and Data Science
+- MBA – Business Data Analytics (Pursuing)
+
+## 🛠️ Technical Skills
+- SQL | PostgreSQL | MySQL
+- Python | Pandas | NumPy | Matplotlib
+- Power BI | DAX | Power Query
+- Advanced Excel
+- Data Cleaning | EDA | Data Visualization
+- Tableau
+
+## 📊 Featured Projects
+1. Customer Shopping Behavior Analysis
+2. HR Analytics Dashboard
+3. Healthcare Revenue Cycle & Claims Reconciliation Analytics
+4. Data Science Salaries Analysis
+
+## 📫 Connect With Me
+- LinkedIn: [Add your LinkedIn URL]
+- GitHub: [Add your GitHub profile URL]
+
+---
+*Turning data into actionable business insights.*
