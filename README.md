@@ -27,8 +27,7 @@ I enjoy working with data, identifying trends, building dashboards and transform
 4. Data Science Salaries Analysis
 
 ## 📫 Connect With Me
-- LinkedIn: [Add your LinkedIn URL]
-- GitHub: [Add your GitHub profile URL]
+- LinkedIn: [(https://www.linkedin.com/in/rajesh-yovan-1a9202255/)]
 
 ---
 *Turning data into actionable business insights.*
